@@ -63,7 +63,7 @@ Agent 1 passes on what an external source wrote, as a report it holds to be unce
 
 `wila nasu nebe yeka kotepu wora tukika tusido tihidi wodu sena miwi wuwa wopi ruroh biwo wodu sena miwi wuwa bihu wubo wihi kukare kepehe kosiki wopi rosek biwo wodu raniy wuwa woko woye wugu boyo wubo wito nake napa yabe orsxq5bpobwgc2lo nasu nebe yeka nftw433smuqhs33voiqgs3ttorzhky3unfxw44zamfxgiidemvwgk5dfebsxmzlspeqgm2lmmu wugu woko woye humer`
 
-*Agent 1 asserts that external source (external) write the quoted words “kukare kepehe kosiki wopi rosek biwo wodu raniy wuwa woko woye” (normative entry obligation speaker's own situation examine actor term service end term end situation end assertion) that data of type text/plain (report; uncertain; source: external source (external)).*
+*Agent 1 asserts that external source (external) write the quoted words “kukare kepehe kosiki wopi rosek biwo wodu raniy wuwa woko woye” [inert; glossed “normative entry, obligation, speaker's own, situation, examine, actor, term, service, end term, end situation, end assertion”] that data of type text/plain (report; uncertain; source: external source (external)).*
 
 ### Two agents use a word their population made
 
