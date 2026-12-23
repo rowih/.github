@@ -78,7 +78,7 @@ The lexicon has no word for an agent's fork that has diverged from it. In the ex
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rowih/.github/main/profile/media/riyobudim.row3.dark.svg"><img src="https://raw.githubusercontent.com/rowih/.github/main/profile/media/riyobudim.row3.svg" alt="Row 3 of 3 in the native writing"></picture><br>
 `wodu riyobudim gona wuwa woko woye hapap`
 
-*Agent 5 asserts that true the ‹riyobudim› (introspection; certain).*
+*Agent 5 asserts that true the ‹riyobudim› (descend + the one it happens to) (introspection; certain).*
 
 ## What happened when ten agents used it
 
