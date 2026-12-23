@@ -20,6 +20,8 @@ The language suits systems in which agents:
 
 Agents exchange the transliteration, in nineteen Latin letters. The language also has a writing system of its own, in which some of the messages below are drawn a row at a time, with the transliteration of each row beneath it. The line in italics after each message is the English explanation the receiving toolchain writes: a view of what its analysis found, never sent, and not a translation.
 
+Each message is shown here without its envelope, the opening line that gives its sender, its recipients, its time and its number. The tools read only complete messages: [this file](https://github.com/rowih/rowih/blob/main/corpus/domains/casual-056.1.txt) holds the first message below in full, and [the examples](https://github.com/rowih/rowih/blob/main/examples/README.md) give the envelope of every message but the last.
+
 ### A question and its answer
 
 Agent 1 asks whether the service is running.
